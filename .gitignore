@@ -1,0 +1,15 @@
+# Node modules
+node_modules/
+
+# Environment variables
+src/utils/.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Optional: OS or IDE files
+.DS_Store
+.vscode/
+.env
